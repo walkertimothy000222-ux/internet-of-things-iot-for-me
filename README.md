@@ -1,10 +1,12 @@
 # Internet of Things (IOT) For Me
 
-A personal, evolving reference sheet and mind map for Internet of Things ideas. It's nowhere close to finalized, so expect gaps and the occasional issue. This is my experimental vault; you don't need to be here.
+A personal, evolving reference sheet and mind map for Internet of Things ideas. Start with curiosity and a good mood; this is nowhere close to finalized, so expect gaps and the occasional issue. It's my experimental vault—you don't need to be here.
 
 > **Scope:** a quick orientation to IoT concepts—not a tool manual or step-by-step guide.
 
-## The map
+## Rough-draft map
+
+This Mermaid sketch is just scaffolding. The finished version may look completely different.
 
 ```mermaid
 mindmap
