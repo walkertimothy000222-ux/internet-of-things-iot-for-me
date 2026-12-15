@@ -2,8 +2,6 @@
 
 A curious, personal reference sheet for connected things—still a work in progress, and very much allowed to have rough edges. Start with a good mood; this is my experimental vault, not a tool manual.
 
-[🎯 The fun to-do sheet](FUN-TO-DO.md)
-
 ![A playful field-notes-style map of IoT topics branching from a central connected device](assets/iot-field-map.svg)
 
 ## The landscape, at a glance
