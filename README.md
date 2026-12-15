@@ -1,12 +1,22 @@
 # Internet of Things (IOT) For Me
 
-A personal, evolving reference sheet and mind map for Internet of Things ideas. Start with curiosity and a good mood; this is nowhere close to finalized, so expect gaps and the occasional issue. It's my experimental vault—you don't need to be here.
+A curious, personal reference sheet for connected things—still a work in progress, and very much allowed to have rough edges. Start with a good mood; this is my experimental vault, not a tool manual.
 
-> **Scope:** a quick orientation to IoT concepts—not a tool manual or step-by-step guide.
+![A playful field-notes-style map of IoT topics branching from a central connected device](assets/iot-field-map.svg)
 
-## Rough-draft map
+## The landscape, at a glance
 
-This Mermaid sketch is just scaffolding. The finished version may look completely different.
+| | | |
+| --- | --- | --- |
+| **Things** | Sensors notice; actuators do. | **Connectivity** | Range, power, speed, and compatibility all matter. |
+| **Edge** | Local logic can keep useful things working offline. | **Cloud** | Devices and services exchange, store, and present information. |
+| **Data** | Telemetry reports; commands request; events call attention. | **Safety & privacy** | Identity, access, updates, and data minimization belong in the design. |
+| **Lifecycle** | Power, deployment, upkeep, and end of life count too. | **Open questions** | The map is a starting point, not the territory. |
+
+<details>
+<summary>Open the rough-draft map (Mermaid)</summary>
+
+This text sketch is scaffolding only. The finished map may look completely different.
 
 ```mermaid
 mindmap
@@ -47,20 +57,12 @@ mindmap
       Maintenance
 ```
 
-## Quick reference
+</details>
 
-| Area | Keep in mind |
-| --- | --- |
-| **Things** | Sensors observe; actuators change something; a controller connects the device's logic to its inputs and outputs. |
-| **Connectivity** | Protocol choices trade off range, power use, data rate, topology, and compatibility. |
-| **Edge and gateways** | Local processing can reduce latency and keep some behavior working when the internet is unavailable. |
-| **Cloud and integration** | Devices and services exchange data through ingestion, storage, APIs, and other integrations. |
-| **Data and applications** | Telemetry describes what a device reports; commands request an action; events and alerts call attention to something. |
-| **Security and privacy** | Think about identity, access, updates, and what data really needs to be collected. |
-| **Lifecycle** | Power, deployment, monitoring, maintenance, and end of life are part of the system too. |
+## A note for later
 
-This is a starting point, not an exhaustive taxonomy. Notes will grow as the map gets clearer.
+☕ Coffee should be a dollar. I don't know Stripe's terms and conditions by heart, so this is just an idea—not a payment setup.
 
-## Coffee
+---
 
-Coffee should be a dollar. I don't know Stripe's terms and conditions by heart, so this is just an idea—not a payment setup.
+*Personal notes, evolving as I learn. Expect gaps, edits, and the occasional issue.*
