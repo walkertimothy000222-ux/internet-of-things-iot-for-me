@@ -1,7 +1,64 @@
 # Internet of Things (IOT) For Me
 
-This is my mind map for Internet of Things ideas, and it's nowhere close to being finalized. If you're tracking this repo, you're definitely going to come across an issue here or there—but don't worry. This is my own experimental vault; you don't need to be here.
+A personal, evolving reference sheet and mind map for Internet of Things ideas. It's nowhere close to finalized, so expect gaps and the occasional issue. This is my experimental vault; you don't need to be here.
+
+> **Scope:** a quick orientation to IoT concepts—not a tool manual or step-by-step guide.
+
+## The map
+
+```mermaid
+mindmap
+  root((IoT))
+    Things
+      Sensors
+      Actuators
+      Microcontrollers
+    Connectivity
+      Wi-Fi
+      Bluetooth LE
+      Zigbee
+      Thread
+      LoRaWAN
+      Cellular
+    Edge and gateways
+      Local processing
+      Protocol bridging
+      Offline behavior
+    Cloud and integration
+      Ingestion
+      Storage
+      APIs
+      Dashboards
+    Data and applications
+      Telemetry
+      Commands
+      Events and alerts
+    Security and privacy
+      Device identity
+      Access control
+      Updates
+      Data minimization
+    Lifecycle
+      Power
+      Deployment
+      Monitoring
+      Maintenance
+```
+
+## Quick reference
+
+| Area | Keep in mind |
+| --- | --- |
+| **Things** | Sensors observe; actuators change something; a controller connects the device's logic to its inputs and outputs. |
+| **Connectivity** | Protocol choices trade off range, power use, data rate, topology, and compatibility. |
+| **Edge and gateways** | Local processing can reduce latency and keep some behavior working when the internet is unavailable. |
+| **Cloud and integration** | Devices and services exchange data through ingestion, storage, APIs, and other integrations. |
+| **Data and applications** | Telemetry describes what a device reports; commands request an action; events and alerts call attention to something. |
+| **Security and privacy** | Think about identity, access, updates, and what data really needs to be collected. |
+| **Lifecycle** | Power, deployment, monitoring, maintenance, and end of life are part of the system too. |
+
+This is a starting point, not an exhaustive taxonomy. Notes will grow as the map gets clearer.
 
 ## Coffee
 
-Coffee should be a dollar. I don't know Stripe's terms and conditions by heart, though, so this is just an idea—not a payment setup.
+Coffee should be a dollar. I don't know Stripe's terms and conditions by heart, so this is just an idea—not a payment setup.
